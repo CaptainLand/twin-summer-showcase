@@ -5,7 +5,7 @@
     <meta name="viewport" content="width=device-width, initial-scale=1.0" />
     <meta
       name="description"
-      content="《影安：双生之夏》是一款以时间回溯、身份与亲情为核心的原创视觉小说游戏，由SeaLandX独立开发。"
+      content="《影安：双生之夏》是一款以时间回溯及悬疑探索为核心的原创视觉小说游戏，由SeaLandX独立开发。"
     />
     <meta name="theme-color" content="#080a09" />
     <meta property="og:type" content="website" />
@@ -28,7 +28,6 @@
 
     <header class="site-header" data-header>
       <a class="brand" href="#top" aria-label="返回首页">
-        <span class="brand-cn">影安</span>
         <span class="brand-en">TWIN SUMMER</span>
       </a>
 
@@ -45,12 +44,9 @@
 
       <nav class="site-nav" id="site-nav" aria-label="主导航" data-nav>
         <a href="#story"><span>01</span>故事</a>
-        <a href="#experience"><span>02</span>体验</a>
-        <a href="#gallery"><span>03</span>画面</a>
-        <a href="#development"><span>04</span>开发</a>
+        <a href="#gallery"><span>02</span>画面</a>
+        <a href="#development"><span>03</span>开发</a>
       </nav>
-
-      <div class="header-status"><i></i> DEVELOPMENT PREVIEW</div>
     </header>
 
     <main id="main">
@@ -60,31 +56,12 @@
         <div class="hero-grain" aria-hidden="true"></div>
 
         <div class="hero-content">
-          <p class="eyebrow reveal">SHADOWS OF YING'AN</p>
           <h1 id="hero-title" class="hero-title reveal">
             <span>影安</span>
             <small>双生之夏</small>
           </h1>
           <p class="hero-tagline reveal">在同一个夏天，醒来一次又一次。</p>
-          <div class="hero-meta reveal" aria-label="项目标签">
-            <span>原创视觉小说</span>
-            <span>个人独立开发</span>
-            <span>开发中</span>
-          </div>
-          <div class="hero-actions reveal">
-            <a class="button button-primary" href="#story">进入影安 <b>↓</b></a>
-            <a class="button button-ghost" href="#gallery">浏览游戏画面</a>
-          </div>
-        </div>
-
-        <div class="hero-note reveal" aria-label="项目简介">
-          <span class="note-index">NO. 013</span>
-          <p>一座被群山与旧日秘密包围的小城。一个原本普通，却开始反复抵达死亡的夏天。</p>
-        </div>
-
-        <div class="hero-scroll" aria-hidden="true">
-          <span>SCROLL TO ARCHIVE</span>
-          <i></i>
+          <a class="hero-link reveal" href="#story">进入影安 <b>↓</b></a>
         </div>
       </section>
 
@@ -97,7 +74,7 @@
 
         <div class="story-copy reveal">
           <p class="lead">
-            2013年7月，准高三生远天从一场十天后的死亡中醒来。熟悉的假期仍在继续，命运却沿着相同的轨迹不断收紧。
+            2013年7月，准高三生远天从一场十天后的死亡中醒来。熟悉的日子仍在继续，但命运却沿着相同的轨迹走向死亡。
           </p>
           <p>
             为了守住妹妹与朋友，她开始追索失去的记忆、影安小城的阴影，以及那些拥有熟悉面孔、却不应存在的人。在一次次回溯中，血缘、身份与选择被重新定义——有些关系并非天生，而是人在命运面前主动做出的回答。
@@ -127,57 +104,14 @@
       <section class="quote-section" aria-label="世界观引言">
         <div class="quote-bg" aria-hidden="true"></div>
         <blockquote class="reveal">
-          <p>“影安是一座在白云深处里的小城。”</p>
+          <p>影安是一座在白云深处里的小城。</p>
           <footer>群山向两侧退开，河流贴着县城边缘绕行。故事，就从这里开始。</footer>
         </blockquote>
       </section>
 
-      <section class="section experience-section" id="experience">
-        <div class="section-index reveal" aria-hidden="true">02</div>
-        <div class="section-heading reveal">
-          <p class="kicker">EXPERIENCE / 体验</p>
-          <h2>让剧情、声音与界面<br />组成一套完整叙事。</h2>
-        </div>
-
-        <div class="feature-list">
-          <article class="feature reveal">
-            <div class="feature-number">A</div>
-            <div>
-              <h3>自制 AVG 游戏引擎</h3>
-              <p>以Vue 3为底层，自制剧本解析器与运行时导演层；用独立语法组织场景、角色、分支、跳转、天气、滤镜、转场与结局，让长篇内容迭代脱离硬编码。</p>
-            </div>
-            <span class="feature-tag">SELF-BUILT AVG RUNTIME</span>
-          </article>
-          <article class="feature reveal">
-            <div class="feature-number">B</div>
-            <div>
-              <h3>视觉演出与音频场景</h3>
-              <p>支持角色立绘、CG、打字机文本、镜头效果，并分别管理BGM、环境音、音效与角色语音。</p>
-            </div>
-            <span class="feature-tag">AUDIO · VISUAL</span>
-          </article>
-          <article class="feature reveal">
-            <div class="feature-number">C</div>
-            <div>
-              <h3>档案与收集系统</h3>
-              <p>包含24个存档槽位、自动存档、剧情回溯，以及人物、世界词条、CG和音乐的渐进式解锁。</p>
-            </div>
-            <span class="feature-tag">ARCHIVE SYSTEM</span>
-          </article>
-          <article class="feature reveal">
-            <div class="feature-number">D</div>
-            <div>
-              <h3>桌面与移动端构建</h3>
-              <p>基于Vue 3构建游戏本体，通过Electron与Capacitor形成Windows和Android双端发布路径。</p>
-            </div>
-            <span class="feature-tag">MULTI-PLATFORM</span>
-          </article>
-        </div>
-      </section>
-
       <section class="gallery-section" id="gallery" aria-labelledby="gallery-title">
         <div class="gallery-head section">
-          <div class="section-index reveal" aria-hidden="true">03</div>
+          <div class="section-index reveal" aria-hidden="true">02</div>
           <div class="section-heading reveal">
             <p class="kicker">VISUAL ARCHIVE / 画面记录</p>
             <h2 id="gallery-title">一座小城，<br />两种夏天。</h2>
@@ -222,10 +156,10 @@
       </section>
 
       <section class="section development-section" id="development">
-        <div class="section-index reveal" aria-hidden="true">04</div>
+        <div class="section-index reveal" aria-hidden="true">03</div>
         <div class="section-heading reveal">
           <p class="kicker">DEVELOPMENT / 独立开发</p>
-          <h2>从自制 AVG 引擎，<br />到 GB 级内容工程。</h2>
+          <h2>用自制 AVG 引擎，<br />让长篇故事真正可游玩。</h2>
         </div>
 
         <div class="dev-layout">
@@ -238,7 +172,7 @@
             <div class="stat reveal"><dt>7</dt><dd>章主剧本内容</dd></div>
             <div class="stat reveal"><dt>29K+</dt><dd>行剧情脚本</dd></div>
             <div class="stat reveal"><dt>1.42 GB</dt><dd>游戏资源规模</dd></div>
-            <div class="stat reveal"><dt>数百</dt><dd>小时开发与构建</dd></div>
+            <div class="stat reveal"><dt>500+</dt><dd>小时开发与构建</dd></div>
           </dl>
 
           <div class="resource-ledger reveal" aria-label="内容资源统计">
