@@ -1,0 +1,301 @@
+<!doctype html>
+<html lang="zh-CN">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <meta
+      name="description"
+      content="《影安：双生之夏》是一款以时间回溯、身份与亲情为核心的原创视觉小说游戏，由SeaLandX独立开发。"
+    />
+    <meta name="theme-color" content="#080a09" />
+    <meta property="og:type" content="website" />
+    <meta property="og:title" content="影安：双生之夏｜原创视觉小说" />
+    <meta
+      property="og:description"
+      content="在同一个夏天，醒来一次又一次。查看游戏简介、系统设计与开发画面。"
+    />
+    <meta
+      property="og:image"
+      content="https://captainland.github.io/twin-summer-showcase/assets/mainmenu.png"
+    />
+    <meta property="og:locale" content="zh_CN" />
+    <title>影安：双生之夏｜原创视觉小说</title>
+    <link rel="stylesheet" href="styles.css" />
+    <script src="script.js" defer></script>
+  </head>
+  <body>
+    <a class="skip-link" href="#main">跳至正文</a>
+
+    <header class="site-header" data-header>
+      <a class="brand" href="#top" aria-label="返回首页">
+        <span class="brand-cn">影安</span>
+        <span class="brand-en">TWIN SUMMER</span>
+      </a>
+
+      <button
+        class="nav-toggle"
+        type="button"
+        aria-label="打开导航"
+        aria-expanded="false"
+        aria-controls="site-nav"
+        data-nav-toggle
+      >
+        <span></span><span></span>
+      </button>
+
+      <nav class="site-nav" id="site-nav" aria-label="主导航" data-nav>
+        <a href="#story"><span>01</span>故事</a>
+        <a href="#experience"><span>02</span>体验</a>
+        <a href="#gallery"><span>03</span>画面</a>
+        <a href="#development"><span>04</span>开发</a>
+      </nav>
+
+      <div class="header-status"><i></i> DEVELOPMENT PREVIEW</div>
+    </header>
+
+    <main id="main">
+      <section class="hero" id="top" aria-labelledby="hero-title">
+        <div class="hero-image" aria-hidden="true"></div>
+        <div class="hero-shade" aria-hidden="true"></div>
+        <div class="hero-grain" aria-hidden="true"></div>
+
+        <div class="hero-content">
+          <p class="eyebrow reveal">SHADOWS OF YING'AN</p>
+          <h1 id="hero-title" class="hero-title reveal">
+            <span>影安</span>
+            <small>双生之夏</small>
+          </h1>
+          <p class="hero-tagline reveal">在同一个夏天，醒来一次又一次。</p>
+          <div class="hero-meta reveal" aria-label="项目标签">
+            <span>原创视觉小说</span>
+            <span>个人独立开发</span>
+            <span>开发中</span>
+          </div>
+          <div class="hero-actions reveal">
+            <a class="button button-primary" href="#story">进入影安 <b>↓</b></a>
+            <a class="button button-ghost" href="#gallery">浏览游戏画面</a>
+          </div>
+        </div>
+
+        <div class="hero-note reveal" aria-label="项目简介">
+          <span class="note-index">NO. 013</span>
+          <p>一座被群山与旧日秘密包围的小城。一个原本普通，却开始反复抵达死亡的夏天。</p>
+        </div>
+
+        <div class="hero-scroll" aria-hidden="true">
+          <span>SCROLL TO ARCHIVE</span>
+          <i></i>
+        </div>
+      </section>
+
+      <section class="section story-section" id="story">
+        <div class="section-index reveal" aria-hidden="true">01</div>
+        <div class="section-heading reveal">
+          <p class="kicker">STORY / 故事</p>
+          <h2>盛夏尚未结束，<br />结局已经发生。</h2>
+        </div>
+
+        <div class="story-copy reveal">
+          <p class="lead">
+            2013年7月，准高三生远天从一场十天后的死亡中醒来。熟悉的假期仍在继续，命运却沿着相同的轨迹不断收紧。
+          </p>
+          <p>
+            为了守住妹妹与朋友，她开始追索失去的记忆、影安小城的阴影，以及那些拥有熟悉面孔、却不应存在的人。在一次次回溯中，血缘、身份与选择被重新定义——有些关系并非天生，而是人在命运面前主动做出的回答。
+          </p>
+          <p class="spoiler-note">本页仅展示世界观与系统，不涉及关键剧情解答。</p>
+        </div>
+
+        <div class="story-themes">
+          <article class="theme-card reveal">
+            <span>01</span>
+            <h3>时间回溯</h3>
+            <p>死亡并非终点，而是调查与选择的起点。</p>
+          </article>
+          <article class="theme-card reveal">
+            <span>02</span>
+            <h3>身份谜题</h3>
+            <p>相同的面孔背后，藏着截然不同的生命。</p>
+          </article>
+          <article class="theme-card reveal">
+            <span>03</span>
+            <h3>亲情选择</h3>
+            <p>家人由血缘决定，还是由共同生活与守护决定？</p>
+          </article>
+        </div>
+      </section>
+
+      <section class="quote-section" aria-label="世界观引言">
+        <div class="quote-bg" aria-hidden="true"></div>
+        <blockquote class="reveal">
+          <p>“影安是一座在白云深处里的小城。”</p>
+          <footer>群山向两侧退开，河流贴着县城边缘绕行。故事，就从这里开始。</footer>
+        </blockquote>
+      </section>
+
+      <section class="section experience-section" id="experience">
+        <div class="section-index reveal" aria-hidden="true">02</div>
+        <div class="section-heading reveal">
+          <p class="kicker">EXPERIENCE / 体验</p>
+          <h2>让剧情、声音与界面<br />组成一套完整叙事。</h2>
+        </div>
+
+        <div class="feature-list">
+          <article class="feature reveal">
+            <div class="feature-number">A</div>
+            <div>
+              <h3>自制 AVG 游戏引擎</h3>
+              <p>以Vue 3为底层，自制剧本解析器与运行时导演层；用独立语法组织场景、角色、分支、跳转、天气、滤镜、转场与结局，让长篇内容迭代脱离硬编码。</p>
+            </div>
+            <span class="feature-tag">SELF-BUILT AVG RUNTIME</span>
+          </article>
+          <article class="feature reveal">
+            <div class="feature-number">B</div>
+            <div>
+              <h3>视觉演出与音频场景</h3>
+              <p>支持角色立绘、CG、打字机文本、镜头效果，并分别管理BGM、环境音、音效与角色语音。</p>
+            </div>
+            <span class="feature-tag">AUDIO · VISUAL</span>
+          </article>
+          <article class="feature reveal">
+            <div class="feature-number">C</div>
+            <div>
+              <h3>档案与收集系统</h3>
+              <p>包含24个存档槽位、自动存档、剧情回溯，以及人物、世界词条、CG和音乐的渐进式解锁。</p>
+            </div>
+            <span class="feature-tag">ARCHIVE SYSTEM</span>
+          </article>
+          <article class="feature reveal">
+            <div class="feature-number">D</div>
+            <div>
+              <h3>桌面与移动端构建</h3>
+              <p>基于Vue 3构建游戏本体，通过Electron与Capacitor形成Windows和Android双端发布路径。</p>
+            </div>
+            <span class="feature-tag">MULTI-PLATFORM</span>
+          </article>
+        </div>
+      </section>
+
+      <section class="gallery-section" id="gallery" aria-labelledby="gallery-title">
+        <div class="gallery-head section">
+          <div class="section-index reveal" aria-hidden="true">03</div>
+          <div class="section-heading reveal">
+            <p class="kicker">VISUAL ARCHIVE / 画面记录</p>
+            <h2 id="gallery-title">一座小城，<br />两种夏天。</h2>
+          </div>
+          <p class="gallery-intro reveal">点击任意画面查看大图。所有截图均来自当前可运行版本。</p>
+        </div>
+
+        <div class="gallery-grid">
+          <button class="gallery-item gallery-wide reveal" type="button" data-lightbox="assets/game-fracture.png" data-caption="剧情演出 · 命运裂缝">
+            <img src="assets/game-fracture.png" alt="蓝色教堂碎裂场景中的金发角色" loading="lazy" decoding="async" />
+            <span><b>剧情演出</b><small>命运裂缝 / 01</small></span>
+          </button>
+          <button class="gallery-item reveal" type="button" data-lightbox="assets/game-summer.png" data-caption="剧情演出 · 夏日间奏">
+            <img src="assets/game-summer.png" alt="三位角色在夏日房间里吃西瓜" loading="lazy" decoding="async" />
+            <span><b>剧情演出</b><small>夏日间奏 / 02</small></span>
+          </button>
+          <button class="gallery-item reveal" type="button" data-lightbox="assets/chapters.png" data-caption="章节系统 · 十章结构">
+            <img src="assets/chapters.png" alt="游戏章节选择界面" loading="lazy" decoding="async" />
+            <span><b>章节系统</b><small>十章结构 / 03</small></span>
+          </button>
+          <button class="gallery-item gallery-tall reveal" type="button" data-lightbox="assets/cg-gallery.png" data-caption="收藏系统 · CG图鉴">
+            <img src="assets/cg-gallery.png" alt="游戏CG收藏画廊" loading="lazy" decoding="async" />
+            <span><b>收藏系统</b><small>CG图鉴 / 04</small></span>
+          </button>
+          <button class="gallery-item reveal" type="button" data-lightbox="assets/characters.png" data-caption="人物系统 · 角色档案">
+            <img src="assets/characters.png" alt="游戏人物档案界面" loading="lazy" decoding="async" />
+            <span><b>人物系统</b><small>角色档案 / 05</small></span>
+          </button>
+          <button class="gallery-item reveal" type="button" data-lightbox="assets/tips.png" data-caption="世界系统 · 影安词条">
+            <img src="assets/tips.png" alt="游戏世界观词条界面" loading="lazy" decoding="async" />
+            <span><b>世界系统</b><small>影安词条 / 06</small></span>
+          </button>
+          <button class="gallery-item reveal" type="button" data-lightbox="assets/load-archive.png" data-caption="档案系统 · 24个存档位">
+            <img src="assets/load-archive.png" alt="游戏读取档案界面" loading="lazy" decoding="async" />
+            <span><b>档案系统</b><small>24个存档位 / 07</small></span>
+          </button>
+          <button class="gallery-item gallery-wide reveal" type="button" data-lightbox="assets/settings.png" data-caption="系统设置 · 画面、音频与文本">
+            <img src="assets/settings.png" alt="游戏画面设置界面" loading="lazy" decoding="async" />
+            <span><b>系统设置</b><small>画面 · 音频 · 文本 / 08</small></span>
+          </button>
+        </div>
+      </section>
+
+      <section class="section development-section" id="development">
+        <div class="section-index reveal" aria-hidden="true">04</div>
+        <div class="section-heading reveal">
+          <p class="kicker">DEVELOPMENT / 独立开发</p>
+          <h2>从自制 AVG 引擎，<br />到 GB 级内容工程。</h2>
+        </div>
+
+        <div class="dev-layout">
+          <div class="dev-copy reveal">
+            <p class="lead">《影安：双生之夏》由SeaLandX独立统筹开发。项目没有套用现成视觉小说模板，而是在Vue 3之上自制AVG运行时与内容生产管线，覆盖世界观、长篇剧本、演出调度、交互系统、资源整合与多端构建。</p>
+            <p>项目已进入完整内容制作与持续打磨阶段。开发过程深度使用AI Agent与AIGC工具辅助需求拆解、程序实现、资源生产、审查调试和版本迭代，但叙事方向、系统设计与最终取舍均由开发者统筹完成。</p>
+          </div>
+
+          <dl class="stats" aria-label="项目规模">
+            <div class="stat reveal"><dt>7</dt><dd>章主剧本内容</dd></div>
+            <div class="stat reveal"><dt>29K+</dt><dd>行剧情脚本</dd></div>
+            <div class="stat reveal"><dt>1.42 GB</dt><dd>游戏资源规模</dd></div>
+            <div class="stat reveal"><dt>数百</dt><dd>小时开发与构建</dd></div>
+          </dl>
+
+          <div class="resource-ledger reveal" aria-label="内容资源统计">
+            <div class="resource-ledger-head">
+              <p>CONTENT INVENTORY</p>
+              <span>基于当前游戏主体工程统计</span>
+            </div>
+            <dl>
+              <div><dt>150+</dt><dd>场景背景</dd></div>
+              <div><dt>76</dt><dd>CG图鉴</dd></div>
+              <div><dt>100+</dt><dd>角色立绘</dd></div>
+              <div><dt>92</dt><dd>音乐资源</dd></div>
+              <div><dt>60</dt><dd>音效资源</dd></div>
+            </dl>
+          </div>
+
+          <div class="tech-stack reveal">
+            <p>TECHNOLOGY</p>
+            <ul>
+              <li>Vue 3</li><li>Pinia</li><li>Vite</li><li>Electron</li><li>Capacitor</li><li>Custom Script Engine</li>
+            </ul>
+          </div>
+        </div>
+      </section>
+
+      <section class="release-section">
+        <div class="release-bg" aria-hidden="true"></div>
+        <div class="release-content reveal">
+          <p class="kicker">CURRENT STATUS / 当前状态</p>
+          <h2>故事仍在继续。</h2>
+          <p>当前版本暂不提供公开下载，可在开发者本地设备预览。项目仍在持续完善，并计划后续于Steam等平台正式上线。</p>
+          <div class="release-actions">
+            <a class="button button-primary" href="https://github.com/CaptainLand/twin-summer-showcase" target="_blank" rel="noreferrer">查看展示仓库 <b>↗</b></a>
+            <a class="button button-ghost" href="#top">返回开头 ↑</a>
+          </div>
+        </div>
+        <p class="release-mark" aria-hidden="true">TWIN<br />SUMMER</p>
+      </section>
+    </main>
+
+    <footer class="site-footer">
+      <div>
+        <span>影安：双生之夏</span>
+        <small>SHADOWS OF YING'AN: TWIN SUMMER</small>
+      </div>
+      <p>个人独立开发 · SeaLandX</p>
+      <p>© 2026 ALL RIGHTS RESERVED.</p>
+    </footer>
+
+    <dialog class="lightbox" data-lightbox-dialog aria-label="截图预览">
+      <button class="lightbox-close" type="button" aria-label="关闭预览" data-lightbox-close>×</button>
+      <button class="lightbox-nav lightbox-prev" type="button" aria-label="上一张" data-lightbox-prev>←</button>
+      <figure>
+        <img src="" alt="" data-lightbox-image />
+        <figcaption><span data-lightbox-caption></span><small data-lightbox-count></small></figcaption>
+      </figure>
+      <button class="lightbox-nav lightbox-next" type="button" aria-label="下一张" data-lightbox-next>→</button>
+    </dialog>
+  </body>
+</html>
